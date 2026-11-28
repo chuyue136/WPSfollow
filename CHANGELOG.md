@@ -2,6 +2,18 @@
 
 格式：按日期分组，`新增` / `修复` / `实测记录`。修复条目都附**日志指纹**，方便对照历史日志复盘。
 
+## 2026-11-28（项目停止维护，v0.2.4 为终版）
+
+### 归档
+
+- **本项目停止开发与维护**：`v0.2.4` 是最后一个版本，此后不再发版、不再修 bug、不再回应 issue。
+  仓库归档为只读，代码与 Release 保留可下载；插件市场条目保留，但标注「停止维护」。
+- **清理临时探针**：删除 2026-10-30 为验证"屏幕边缘置顶按钮"做的临时文件
+  `WpsInkSync/SideProbe.cs`（含插件里两处 `SideProbe.Start/Stop` 调用）与 `tools/probe-*.ps1`（6 个排查脚本）。
+  工作区已恢复为与 `v0.2.4` 发布包一致：`WpsInkSync/icpx/WpsInkSync.icpx` 48,830 B，
+  SHA256 `c42bc40df88e80ee2b3ad0b97d3d12be2915a67d4de2bb0f768fb58ba58c1c79`。
+- 归档说明与接手入口见 [docs/FINAL-STATUS.md](docs/FINAL-STATUS.md)。
+
 ## 2026-10-28（v0.2.4 显示策略改为"仅当 WPS doc(x)/PDF 时"）
 
 ### 新增

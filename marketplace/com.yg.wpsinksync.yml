@@ -1,7 +1,7 @@
 id: com.yg.wpsinksync
 name: WPS 墨迹同步
 version: 0.2.0
-description: 在 ICC CE 浮动工具栏加一排翻页按钮，按一下让 WPS 里的 doc 或 pdf 滚动 N 格，同时把白板上的批注笔迹按同样的像素平移
+description: 在 ICC CE 浮动工具栏加一排翻页按钮，按一下让 WPS 里的 doc 或 pdf 滚动 N 格，同时把白板上的批注笔迹按同样的像素平移（项目已停止维护，v0.2.4 为终版；新版本 ICC / WPS 可能不兼容）
 author: chuyue136
 entranceAssembly: WpsInkSync.dll
 apiVersion: 1.0.0
