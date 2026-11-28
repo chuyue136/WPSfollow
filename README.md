@@ -2,10 +2,10 @@
 
 ## 项目已停止维护（2026-11-28
 > 最后一个版本是 **v0.2.4**，之后不再更新，项目内容相关 issue 不再回应。
-> 代码、Release 和安装包都留在原处，可以照常下载和使用——只是出了问题不会有人修。
+> 代码、Release 和安装包均保留，可下载。
 > 适配范围：开发时的 ICC CE（插件 SDK `1.8.0.8-g90c1bad8f3`）与当时的 WPS 版本。ICC 或 WPS 之后升级，
 > 可能出现按钮不显示、笔迹不跟随等情况。
-> 停止原因、已踩过的坑、想接手该从哪看：见 [docs/FINAL-STATUS.md](docs/FINAL-STATUS.md)。
+> 停止的原因、踩过的坑、想接手详见 [docs/FINAL-STATUS.md](docs/FINAL-STATUS.md)。
 
 ## 介绍
 在 [InkCanvasForClass CE](https://github.com/InkCanvasForClass/InkCanvasForClass) 的浮动工具栏里加一排翻页按钮：
